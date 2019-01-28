@@ -2,9 +2,9 @@
 ### ### ۱- How to activate SSH 
 
 Disabling Password Authentication
-1. 1-- Nano etc/ssh/sshd_config
-1. 2-- Change the ligne “#PermitRootLogin Prohibit-password” To “PermitRootLogin Yes”
-1. 3-- Service SSH restart
+1. -- Nano etc/ssh/sshd_config
+1. -- Change the ligne “#PermitRootLogin Prohibit-password” To “PermitRootLogin Yes”
+1. -- Service SSH restart
 
 ### ### ۲- How to Install nginx 
 
