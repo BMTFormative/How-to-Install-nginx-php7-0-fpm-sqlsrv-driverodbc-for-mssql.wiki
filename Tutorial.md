@@ -6,7 +6,7 @@ Disabling Password Authentication
 1. -- Change the ligne “#PermitRootLogin Prohibit-password” To “PermitRootLogin Yes”
 1. -- Service SSH restart
 
-### ### ۲- How to Install nginx 
+۲- How to Install nginx 
 
 1. -- nano etc/apt/source.list
 1. -- Copy these lines
