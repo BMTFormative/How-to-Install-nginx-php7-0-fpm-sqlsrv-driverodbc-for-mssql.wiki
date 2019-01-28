@@ -8,17 +8,17 @@ Disabling Password Authentication
 
 ### ### ۲- How to Install nginx 
 
-1-- nano etc/apt/source.list
-2-- Copy these lines
-    deb http://ftp.fr.debian.org/debian/ stretch main
-    deb-src http://ftp.fr.debian.org/debian/ stretch main
-    deb http://security.debian.org/debian-security stretch/updates  main contrib
-    deb-src http://security.debian.org/debian-security stretch/updates main contrib
-    deb http://ftp.fr.debian.org/debian/ stretch-updates main contrib
-    deb-src http://ftp.fr.debian.org/debian/ stretch-updates main contrib
-3-- apt-get update
-4-- apt-get install nginx
-5-- (Optional)service nginx status
+1. 1-- nano etc/apt/source.list
+1. 2-- Copy these lines
+1.     deb http://ftp.fr.debian.org/debian/ stretch main
+1.     deb-src http://ftp.fr.debian.org/debian/ stretch main
+1.     deb http://security.debian.org/debian-security stretch/updates  main contrib
+1.     deb-src http://security.debian.org/debian-security stretch/updates main contrib
+1.     deb http://ftp.fr.debian.org/debian/ stretch-updates main contrib
+1.     deb-src http://ftp.fr.debian.org/debian/ stretch-updates main contrib
+1. 3-- apt-get update
+1. 4-- apt-get install nginx
+1. 5-- (Optional)service nginx status
 
 ### ### ۳- How to Install PHP7.0-FPM 
 
