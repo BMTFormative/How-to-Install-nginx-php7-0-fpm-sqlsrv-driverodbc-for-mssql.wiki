@@ -30,7 +30,7 @@ Disabling Password Authentication
 1. -- pecl install sqlsrv
 1. -- pecl install pdo_sqlsrv
 1. - Download the two files ( “ 30-pdo_sqlsrv.ini ” & “ 20-sqlsrv.ini ” ) from this URL https://github.com/Microsoft/msphpsql/releases
-1. -- Copy these files in “ etc/php/7.0/fpm/conf.d ” 
+1. -- Copy these files in “ etc/php/7.0/cli/conf.d ” 
 1.  – echo extension=pdo_sqlsrv.so >> `php --ini | grep "Scan for additional .ini files" | sed -e "s|.*:\s*||"`/30-pdo_sqlsrv.ini
 
 #  ٥ - How to install Microsoft ODBC Driver 17 For SQL server
